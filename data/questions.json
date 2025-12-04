@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of France?",
+    "options": ["Paris", "Berlin", "Madrid", "Rome"],
+    "answer": "Paris",
+    "explanation": "Paris is the capital of France and has been since the 10th century."
+  },
+  {
+    "id": 2,
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Mars", "Venus", "Earth", "Jupiter"],
+    "answer": "Mars",
+    "explanation": "Mars appears red due to iron oxide (rust) on its surface."
+  },
+  {
+    "id": 3,
+    "question": "What is the capital of Indonesia?",
+    "options": ["Bali", "Surabaya", "Jakarta", "Medan"],
+    "answer": "Jakarta",
+    "explanation": "Jakarta is the capital of Indonesia and is located on the island of Java."
+  },
+  {
+    "id": 4,
+    "question": "Which is NOT a budget airline?",
+    "options": ["AirAsia", "Scoot", "Singapore Airlines", "Citilink"],
+    "answer": "Singapore Airlines",
+    "explanation": "Singapore Airlines is a full-service carrier, unlike the other low-cost airlines listed."
+  },
+  {
+    "id": 5,
+    "question": "Which one of the following airlines operates the A380?",
+    "options": ["Emirates", "AirAsia", "Garuda Indonesia", "Scoot"],
+    "answer": "Emirates",
+    "explanation": "Emirates operates the largest fleet of Airbus A380 aircraft."
+  },
+  {
+    "id": 6,
+    "question": "Which part of an aircraft helps it to control its roll?",
+    "options": ["Rudder", "Aileron", "Elevator", "Flaps"],
+    "answer": "Aileron",
+    "explanation": "Ailerons move in opposite directions to roll the aircraft left or right."
+  },
+  {
+    "id": 7,
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Leonardo da Vinci", "Vincent van Gogh", "Pablo Picasso", "Michelangelo"],
+    "answer": "Leonardo da Vinci",
+    "explanation": "Leonardo da Vinci painted the Mona Lisa in the early 1500s."
+  },
+  {
+    "id": 8,
+    "question": "Which airport has the IATA code 'LHR'?",
+    "options": ["London Heathrow", "Los Angeles", "Lisbon", "Lahore"],
+    "answer": "London Heathrow",
+    "explanation": "LHR is the IATA code for London Heathrow Airport."
+  },
+  {
+    "id": 9,
+    "question": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean covers one-third of Earth's surface, making it the largest."
+  },
+  {
+    "id": 10,
+    "question": "Which of the following aircraft is made by Boeing?",
+    "options": ["A320", "A350", "B737", "A220"],
+    "answer": "B737",
+    "explanation": "The Boeing 737 is made by Boeing, while the others are Airbus aircraft."
+  },
+  {
+    "id": 11,
+    "question": "Which airport has the IATA code 'SIN'?",
+    "options": ["London Heathrow", "Singapore Changi", "Kuala Lumpur", "Jakarta"],
+    "answer": "Singapore Changi",
+    "explanation": "SIN is the IATA code for Singapore Changi Airport."
+  },
+  {
+    "id": 12,
+    "question": "What does the 'ER' stand for in Boeing 777-300ER?",
+    "options": ["Extended Range", "Extra Runway", "Enhanced Reliability", "Engine Reserve"],
+    "answer": "Extended Range",
+    "explanation": "ER stands for Extended Range, allowing longer-distance flights."
+  },
+  {
+    "id": 13,
+    "question": "Which layer of the atmosphere do most commercial aircraft cruise in?",
+    "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+    "answer": "Stratosphere",
+    "explanation": "Aircraft cruise in the stratosphere because it has less turbulence and thin air."
+  },
+  {
+    "id": 14,
+    "question": "In which year did the Concorde retire from service?",
+    "options": ["1999", "2001", "2003", "2005"],
+    "answer": "2003",
+    "explanation": "Concorde retired in 2003 after over 25 years of service."
+  },
+  {
+    "id": 15,
+    "question": "What is the smallest prime number that is also even?",
+    "options": ["1", "2", "3", "5"],
+    "answer": "2",
+    "explanation": "2 is the only even prime number."
+  },
+  {
+    "id": 16,
+    "question": "Which airport has the longest runway in the world?",
+    "options": ["Denver International Airport", "King Fahd International Airport", "Qamdo Bamda Airport", "Beijing Daxing International Airport"],
+    "answer": "Qamdo Bamda Airport",
+    "explanation": "Qamdo Bamda Airport has a runway over 5,500 meters long due to high altitude."
+  },
+  {
+    "id": 17,
+    "question": "Which aircraft is known as the 'Queen of the Skies'?",
+    "options": ["Boeing 747", "Airbus A380", "Concorde", "Boeing 777"],
+    "answer": "Boeing 747",
+    "explanation": "The Boeing 747 earned the nickname due to its iconic design and long-range capability."
+  },
+  {
+    "id": 18,
+    "question": "What is the chemical symbol for the element gold?",
+    "options": ["Au", "Ag", "Gd", "Go"],
+    "answer": "Au",
+    "explanation": "Au is derived from the Latin name for gold, 'Aurum'."
+  },
+  {
+    "id": 19,
+    "question": "Which airline was the launch customer for the Airbus A350?",
+    "options": ["Singapore Airlines", "Qatar Airways", "Emirates", "Lufthansa"],
+    "answer": "Qatar Airways",
+    "explanation": "Qatar Airways received the first Airbus A350 in 2014."
+  },
+  {
+    "id": 20,
+    "question": "What is the approximate cruising speed of a commercial Boeing 737?",
+    "options": ["550 km/h", "780 km/h", "900 km/h", "1,050 km/h"],
+    "answer": "780 km/h",
+    "explanation": "A Boeing 737 typically cruises at around 780 km/h."
+  },
+  {
+    "id": 21,
+    "question": "Which engine type powers the Concorde?",
+    "options": ["Turbojet", "Turboprop", "Turbofan", "Ramjet"],
+    "answer": "Turbojet",
+    "explanation": "Concorde used turbojet engines capable of sustaining supersonic speeds."
+  },
+  {
+    "id": 22,
+    "question": "Which country has the most airports in the world?",
+    "options": ["United States", "China", "India", "Brazil"],
+    "answer": "United States",
+    "explanation": "The United States has over 5,000 public airports, more than any other country."
+  },
+  {
+    "id": 23,
+    "question": "What does the ICAO code 'KJFK' stand for?",
+    "options": ["John F. Kennedy International Airport, USA", "King Khalid International Airport, Saudi Arabia", "JFK Memorial Airport, UK", "Kuala Lumpur International Airport, Malaysia"],
+    "answer": "John F. Kennedy International Airport, USA",
+    "explanation": "ICAO codes beginning with 'K' represent airports in the United States."
+  },
+  {
+    "id": 24,
+    "question": "Which type of flap is primarily used to increase lift during takeoff?",
+    "options": ["Slotted Flap", "Spoiler", "Elevator", "Rudder"],
+    "answer": "Slotted Flap",
+    "explanation": "Slotted flaps allow air to flow through the slot, increasing lift at lower speeds."
+  },
+  {
+    "id": 25,
+    "question": "Which planet has the strongest gravity in our solar system?",
+    "options": ["Earth", "Jupiter", "Saturn", "Neptune"],
+    "answer": "Jupiter",
+    "explanation": "Jupiter's massive size gives it the strongest gravitational pull."
+  },
+  {
+    "id": 26,
+    "question": "Which airline was the first to operate the Boeing 787 Dreamliner?",
+    "options": ["All Nippon Airways (ANA)", "Qatar Airways", "Singapore Airlines", "United Airlines"],
+    "answer": "All Nippon Airways (ANA)",
+    "explanation": "ANA was the first airline to fly the Boeing 787 in 2011."
+  },
+  {
+    "id": 27,
+    "question": "What is the fastest recorded speed of a manned aircraft?",
+    "options": ["2,124 km/h", "3,529 km/h", "4,520 km/h", "7,273 km/h"],
+    "answer": "7,273 km/h",
+    "explanation": "The North American X-15 reached 7,273 km/h in 1967, the fastest manned aircraft ever."
+  },
+  {
+    "id": 28,
+    "question": "Who wrote the play 'Hamlet'?",
+    "options": ["William Shakespeare", "Christopher Marlowe", "Jane Austen", "Charles Dickens"],
+    "answer": "William Shakespeare",
+    "explanation": "Shakespeare wrote 'Hamlet' around the year 1600."
+  },
+  {
+    "id": 29,
+    "question": "Which airline operates the world's largest fleet of Airbus A320s?",
+    "options": ["IndiGo", "Ryanair", "Lufthansa", "Air France"],
+    "answer": "IndiGo",
+    "explanation": "IndiGo has the world's largest A320 fleet, with hundreds of the type in service."
+  },
+  {
+    "id": 30,
+    "question": "What is the primary purpose of the rudder on an aircraft?",
+    "options": ["Control pitch", "Control yaw", "Control roll", "Increase lift"],
+    "answer": "Control yaw",
+    "explanation": "The rudder turns the aircraft left or right on the vertical axis (yaw)."
+  },
+  {
+    "id": 31,
+    "question": "What was the cause of AirAsia Flight 8501's crash in 2014?",
+    "options": ["Loss of control following a technical malfunction and pilot response error", "Engine fire shortly after takeoff", "Bird strike causing dual engine failure", "Fuel exhaustion due to a leak"],
+    "answer": "Loss of control following a technical malfunction and pilot response error",
+    "explanation": "A faulty rudder system and incorrect pilot recovery caused the aircraft to stall."
+  },
+  {
+    "id": 32,
+    "question": "What was the cause of Singapore Airlines 006's crash in 2000?",
+    "options": ["Typhoon leading to low visibility that caused pilot error", "Engine failure during takeoff", "Fuel exhaustion mid-flight", "Bird strike on rotation"],
+    "answer": "Typhoon leading to low visibility that caused pilot error",
+    "explanation": "The aircraft attempted takeoff on a closed runway during a typhoon with poor visibility."
+  },
+  {
+    "id": 33,
+    "question": "The Airbus A380 is a twin-engine aircraft.",
+    "options": ["True", "False"],
+    "answer": "False",
+    "explanation": "The A380 has four engines, not two."
+  },
+  {
+    "id": 34,
+    "question": "What does ATC stand for in aviation?",
+    "options": ["Air Traffic Control", "Aircraft Thrust Calibration", "Aviation Tracking Center", "Air Transport Company"],
+    "answer": "Air Traffic Control",
+    "explanation": "ATC manages the safe movement of aircraft on the ground and in the air."
+  },
+  {
+    "id": 35,
+    "question": "What is the SI unit of electric current?",
+    "options": ["Ohm", "Volt", "Ampere", "Watt"],
+    "answer": "Ampere",
+    "explanation": "The ampere (A) is the standard SI unit of electric current."
+  },
+  {
+    "id": 36,
+    "question": "Which city is home to the headquarters of Airbus?",
+    "options": ["Toulouse", "Frankfurt", "Paris", "Munich"],
+    "answer": "Toulouse",
+    "explanation": "Airbus headquarters and major assembly lines are located in Toulouse, France."
+  },
+  {
+    "id": 37,
+    "question": "Which country invented paper?",
+    "options": ["China", "Egypt", "Greece", "India"],
+    "answer": "China",
+    "explanation": "Paper was invented in China around 105 AD during the Han dynasty."
+  },
+  {
+    "id": 38,
+    "question": "Which flight number was Malaysia Airlines' missing Boeing 777 in 2014?",
+    "options": ["MH17", "MH370", "MH134", "MH150"],
+    "answer": "MH370",
+    "explanation": "Flight MH370 disappeared in 2014 during a flight from Kuala Lumpur to Beijing."
+  },
+  {
+    "id": 39,
+    "question": "What is the square root of 144?",
+    "options": ["10", "11", "12", "14"],
+    "answer": "12",
+    "explanation": "12 × 12 = 144, so the square root is 12."
+  },
+  {
+    "id": 40,
+    "question": "Which is the world's oldest continuously operating airline?",
+    "options": ["KLM", "Qantas", "Lufthansa", "British Airways"],
+    "answer": "KLM",
+    "explanation": "KLM was founded in 1919 and still operates under its original name."
+  },
+  {
+    "id": 41,
+    "question": "What is the freezing point of water in Celsius?",
+    "options": ["0°C", "50°C", "100°C", "200°C"],
+    "answer": "0°C",
+    "explanation": "Water freezes at 0°C under standard atmospheric pressure."
+  },
+  {
+    "id": 42,
+    "question": "Which major aircraft manufacturer produces the CSeries, now rebranded as the A220?",
+    "options": ["Embraer", "Bombardier", "Airbus", "Mitsubishi"],
+    "answer": "Bombardier",
+    "explanation": "Bombardier originally created the CSeries, which Airbus later acquired and renamed the A220."
+  },
+  {
+    "id": 43,
+    "question": "Who was the first person to fly solo across the Atlantic Ocean?",
+    "options": ["Charles Lindbergh", "Amelia Earhart", "Howard Hughes", "Wilbur Wright"],
+    "answer": "Charles Lindbergh",
+    "explanation": "Lindbergh completed the first solo nonstop flight across the Atlantic in 1927."
+  },
+  {
+    "id": 44,
+    "question": "What is the chemical formula for table salt?",
+    "options": ["NaCl", "KCl", "NaOH", "H2O"],
+    "answer": "NaCl",
+    "explanation": "Table salt is made of sodium chloride (NaCl)."
+  },
+  {
+    "id": 45,
+    "question": "Which airline uses the callsign 'Speedbird'?",
+    "options": ["British Airways", "Lufthansa", "Qatar Airways", "Etihad Airways"],
+    "answer": "British Airways",
+    "explanation": "'Speedbird' is based on BOAC's old logo and is used by British Airways."
+  },
+  {
+    "id": 46,
+    "question": "Which layer of Earth lies directly below the crust?",
+    "options": ["Outer Core", "Inner Core", "Mantle", "Asthenosphere"],
+    "answer": "Mantle",
+    "explanation": "The mantle sits directly beneath Earth's crust and makes up most of the Earth's volume."
+  },
+  {
+    "id": 47,
+    "question": "What is the ICAO code for Singapore Changi Airport?",
+    "options": ["WSSS", "VTSM", "SIN", "WMKK"],
+    "answer": "WSSS",
+    "explanation": "WSSS is the ICAO code for Singapore Changi Airport."
+  },
+  {
+    "id": 48,
+    "question": "What does VFR stand for in aviation?",
+    "options": ["Visual Flight Rules", "Vertical Flight Route", "Variable Fuel Regulation", "Vector Flight Reference"],
+    "answer": "Visual Flight Rules",
+    "explanation": "VFR means pilots navigate mainly by visual references outside the cockpit."
+  },
+  {
+    "id": 49,
+    "question": "Which planet has a day longer than its year?",
+    "options": ["Mercury", "Venus", "Mars", "Neptune"],
+    "answer": "Venus",
+    "explanation": "Venus rotates so slowly that one day is longer than one orbit around the Sun."
+  },
+  {
+    "id": 50,
+    "question": "Which aircraft holds the record for the largest passenger capacity?",
+    "options": ["Airbus A350", "Boeing 777-9", "Airbus A380", "Boeing 747-8"],
+    "answer": "Airbus A380",
+    "explanation": "The A380 can seat over 850 passengers in an all-economy layout, the highest capacity of any airliner."
+  }
+]
