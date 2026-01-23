@@ -5,11 +5,9 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#00FFFF",
   },
   scrollView: {
     flex: 1,
-    backgroundColor: "#00FFFF",
   },
   indexView: {
     flex: 1,
@@ -22,7 +20,8 @@ const styles = StyleSheet.create({
   colorTextInput: {
     borderWidth: 2,
     width: 40,
-    marginHorizontal: 3
+    marginHorizontal: 3,
+    backgroundColor: "white"
   },
   modalBg: {
     flex: 1,

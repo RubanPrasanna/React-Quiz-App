@@ -3,11 +3,20 @@ import styles from "./styles";
 import { useQuiz } from "@/context/QuizContext";
 import { router } from "expo-router";
 import MaterialIcons from "@expo/vector-icons/MaterialIcons";
+import { useEffect, useState } from "react";
+import AsyncStorage from '@react-native-async-storage/async-storage';
 
 export default function QuestionsAndAnswers() {
   const { selectedAnswers, questions, resetQuiz } = useQuiz();
+  const [bg, setBg] = useState("rgb(0, 255, 255)")
+  useEffect(() => {
+    (async () => {
+      const savedBgColor = await AsyncStorage.getItem("appBgColor");
+      if(savedBgColor) setBg(savedBgColor)
+    })();
+  })
   return (
-    <ScrollView style={styles.scrollView} contentContainerStyle={{ alignItems: "center" }}>
+    <ScrollView style={[styles.scrollView, {backgroundColor: bg}]} contentContainerStyle={{ alignItems: "center" }}>
       <Text style={styles.title}>Answers</Text>
       {questions.map((item, index) => (
         <View key={index} style={styles.answerView}>
